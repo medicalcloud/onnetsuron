@@ -2,7 +2,7 @@
 
 清の王孟英（王士雄）『溫熱經緯』に収める、葉天士（葉桂、号は香岩）の「温熱論」（葉香岩外感温熱篇）と、薛生白（薛雪）の作とされる「湿熱病篇」（薛生白湿熱病篇）の原文を、章・条ごとの小さな単位に分け、資料間の異同（校異）、注釈、章虚谷（章楠）の注と王孟英などの按語、日本語訳、解説を付けて、人にも機械にも読みやすい形にしたもの。
 
-温熱論の全20章と湿熱病篇の全46条について、句読点つきの原文、校異・注釈、注・按語（原文）、日本語訳（原文・注・按語の訳と解説）がそろっている。英訳はない。
+温熱論の全20章と湿熱病篇の全46条について、句読点つきの原文、校異・注釈、注・按語（原文）、日本語訳（原文・注・按語の訳と解説）、英訳（日本語訳と同じ内容の英語版）がそろっている。
 
 ## 構成
 
@@ -11,8 +11,10 @@
 02_薛生白湿熱病篇/        湿熱病篇
   index.md      篇首の注・按語（原文）と単位の一覧
   index.ja.md   篇首の注・按語の訳と篇の説明
+  index.en.md   その英訳
   NNN.md        原文（句読点つき）＋校異・校訂・注釈＋注・按語（原文）
   NNN.ja.md     日本語訳：原文の訳・注と按語の訳・解説
+  NNN.en.md     英訳：同じ内容の英語版
 ```
 
 - 温熱論の単位は、王孟英が「上第○章」と記した20章（001〜020）。章の中の本文の段落は〔§1〕〔§2〕…と番号を付け、注・按語は〔§1の後〕のように、どの段落の後にあるかを示した。
@@ -31,7 +33,7 @@
 | title | 単位の題 |
 | punctuated | 原文に句読点があるか |
 
-訳のファイル（`.ja.md`）の頭には `unit` `clause` `lang` `source`（対応する原文のファイル）を付けている。
+訳のファイル（`.ja.md` `.en.md`）の頭には `unit` `clause` `lang` `source`（対応する原文のファイル）を付けている。
 
 ### 原文の示し方
 
@@ -48,6 +50,7 @@
 - 『傷寒論』の条文を引くところは、宋本の条文番号を示した。『和剤局方』の方は、局方の公開版で構成を確かめた。
 - 訳語と表記は、傷寒論・金匱要略などと同じ方針である。
 - 訳は、原文から訳し直した独立の訳と突き合わせる再検討を二度行い、見つかった誤り（一回目3件、二回目3件）を直した。
+- 英訳は日本語訳と同じ単位・同じ段落で、原文から訳し、日本語訳で意味を確かめた。注・按語・解説も英訳した。術語・方剤・生薬の英語は、原則としてこのプロジェクトの用語集に合わせた（方剤・生薬は各単位の初出に「ピンイン（読み; 英名）」）。原文にない字を補った所は [ ] に入れた。英訳は2回のチェック（型の一斉点検、独立の訳・他の古典の英訳との照合）を経ている。
 
 ## 底本と、本文の補い・訂正
 
@@ -83,4 +86,4 @@
 
 ## English summary
 
-Structured edition of Ye Tianshi's *Wenre lun* (Treatise on Warm-Heat Diseases; "Ye Xiangyan waigan wenre pian") and the *Shire bing pian* (Treatise on Damp-Heat Diseases) attributed to Xue Shengbai, as collected in Wang Mengying's *Wenre jingwei* (1852). The *Wenre lun* is divided into Wang Mengying's 20 chapters and the *Shire bing pian* into 46 articles. Each unit contains the punctuated classical text, textual variants and notes, the commentary of Zhang Xugu and the notes of Wang Mengying and others, with Japanese translations and explanatory notes. No English translation is included. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.
+Structured edition of Ye Tianshi's *Wenre lun* (Treatise on Warm-Heat Diseases; "Ye Xiangyan waigan wenre pian") and the *Shire bing pian* (Treatise on Damp-Heat Diseases) attributed to Xue Shengbai, as collected in Wang Mengying's *Wenre jingwei* (1852). The *Wenre lun* is divided into Wang Mengying's 20 chapters and the *Shire bing pian* into 46 articles. Each unit contains the punctuated classical text, textual variants and notes, the commentary of Zhang Xugu and the notes of Wang Mengying and others, with Japanese and English translations and explanatory notes. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The translations were produced with an LLM and may contain errors; they are not medical advice.

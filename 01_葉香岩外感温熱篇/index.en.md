@@ -1,0 +1,18 @@
+---
+lang: "en"
+source: "index.md"
+---
+
+# *Ye Xiangyan waigan wenre pian* (English translation)
+
+The "Wenre lun" (Treatise on Warmth-Heat) of Ye Tianshi (personal name Gui, sobriquet Xiangyan), contained in juan 3 of the *Wenre jingwei*. It is said to have been recorded by his disciple Gu Jingwen. Wang Mengying (Wang Shixiong) divided it into twenty chapters following the Hua Xiuyun edition, and added the commentary of Zhang Xugu (Zhang Nan) and the remarks of himself, Yang, Wang (汪), and others.
+
+## Translation of the opening commentary
+
+[Zhang Xugu] Zhang Xugu says: When Zhongjing discussed external contraction of the six meridians, there were only the pathogens of wind, cold, summer heat, and dampness. He discussed warm disease as arising from hidden qi and did not extend to external contraction. Whether it is because the book has gaps, none of this can be known. Later people therefore made forced and far-fetched interpretations, taking the treatment of the decoction patterns of Da qinglong tang (Daiseiryuto; Major Green-Blue Dragon Decoction), Yuebi tang (Eppito; Maidservant from Yue Decoction), and others as [the treatment of] warm disease, not knowing that in fact they treat patterns of wind-cold transforming into heat. What he says, "Taiyang disease with fever and thirst is warm disease," is the latent pathogen of shaoyin coming out into taiyang; because its heat arises from within, there is thirst and no aversion to cold. In externally contracted warm disease, on the contrary, there is slight aversion to cold at the onset, because the wind pathogen is in the exterior; and there is no thirst, because there is no heat within. It resembles cold damage but in fact is not cold damage. If it is not clearly distinguished, it mostly leads to mistreatment; this is because the principles and methods of Zhongjing are not understood. For wind is the chief of the hundred diseases and has no fixed form. If the weather is cold and chilly, wind transforms following cold and becomes cold damage; if it is warm, wind transforms following heat and becomes warm disease. Because both are external contraction, the signs resemble each other; but the cold or heat of the pathogen differs, and the methods of treatment are entirely different. How can they be confused? For two thousand years the discussions have been many and confused, and none could analyze it clearly. Ye Tianshi of our dynasty first distinguished its source and course and made clear its changes. Not only is this a guide for later students; it truly supplements what was missing in Zhongjing, and its merit is great. I therefore explain its meaning to make it easy to read.
+
+## Notes
+
+- Zhang Xugu places the warm disease of Zhongjing's *Shanghan lun* ("Taiyang disease with fever and thirst, without aversion to cold, is warm disease," clause 6) as due to the latent pathogen of shaoyin, holds that externally contracted warm disease (wind-warmth and the like) is not discussed there, and regards Ye Tianshi's "Wenre lun" as supplementing it.
+- The explanation that wind becomes cold damage when it transforms following cold and warm disease when it transforms following heat continues in Zhang Xugu's commentary on Chapter 1.
+- "Yang" and "Wang (汪)" in the remarks: what is known = in the *Wenre jingwei*, Wang Mengying cites the words of "Yang Suyuan, the magistrate" (juan 2 and juan 3) and "Wang Xiecheng, the provincial graduate" (juan 2), and in the preface the name "Wang Yuezhen of Wucheng" appears as a friend. What is not known = whether "Yang says" and "Wang (汪) remarks" are the remarks of these men. Since this cannot be confirmed within the sources, the names have not been supplied, and they are shown only as "Yang" and "Wang (汪)."
