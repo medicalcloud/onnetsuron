@@ -5,7 +5,7 @@ source: "index.md"
 
 # *Xue Shengbai shire bing pian* (English translation)
 
-The "Shire bing pian" (Treatise on Dampness-Heat Disease) attributed to Xue Shengbai (personal name Xue), contained in juan 4 of the *Wenre jingwei*. It consists of forty-six clauses with the author's commentary (the author's own notes), to which are attached the remarks of Wang Mengying (Wang Shixiong), Yang, Wang (汪), and others, and part of the commentary of Zhang Xugu.
+The "Shire bing pian" (Treatise on Dampness-Heat Disease) attributed to Xue Shengbai (personal name Xue 雪), contained in juan 4 of the *Wenre jingwei*. It consists of forty-six clauses with the author's commentary (the author's own notes), to which are attached the remarks of Wang Mengying (Wang Shixiong), Yang, Wang (汪), and others, and part of the commentary of Zhang Xugu.
 
 ## Translation of the opening remarks
 
